@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Castel Tour and Travel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <!-- HEADER & NAVIGATION -->
+  <header>
+    <a href="#home" class="logo" onclick="showPage('home')">Castel Tour and Travel</a>
+    <button id="menuBtn" onclick="toggleMenu()">Menu</button>
+    <nav id="menu">
+      <a href="#home" onclick="showPage('home')" class="active" id="nav-home">Home</a>
+      <a href="#about" onclick="showPage('about')" id="nav-about">About Ethiopia</a>
+      <a href="#destinations" onclick="showPage('destinations')" id="nav-destinations">Destinations</a>
+      <a href="#gallery" onclick="showPage('gallery')" id="nav-gallery">Gallery</a>
+      <a href="#contact" onclick="showPage('contact')" id="nav-contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= HOME PAGE ================= -->
+    <div id="page-home" class="page">
+      <section class="hero">
+        <p class="label">The land of 13 months of sunshine</p>
+        <h1>Walk through 3,000 years of living culture</h1>
+        <p>Rock-hewn churches, ancient obelisks, coffee ceremonies and festivals. In Ethiopia, heritage is still part of daily life.</p>
+        <p><a class="btn" href="#destinations" onclick="showPage('destinations')">Explore destinations</a></p>
+      </section>
+      <div class="flag-stripe"></div>
+
+      <section class="facts">
+        <div><strong>9</strong><br>UNESCO World Heritage Sites</div>
+        <div><strong>80+</strong><br>Ethnic groups</div>
+        <div><strong>13</strong><br>Months in the calendar</div>
+        <div><strong>3,000+</strong><br>Years of history</div>
+      </section>
+
+      <section class="section gray">
+        <h2>Why travel with Castel?</h2>
+        <p>We connect you with local guides, authentic coffee ceremonies, and historic sites. Your journey supports communities that keep Ethiopian traditions alive.</p>
+        <p>Read more about the country on the <a href="#about" onclick="showPage('about')">About Ethiopia</a> page.</p>
+      </section>
+    </div>
+
+    <!-- ================= ABOUT PAGE ================= -->
+    <div id="page-about" class="page" style="display: none;">
+      <section class="hero small">
+        <p class="label">About Ethiopia</p>
+        <h1>A country with its own calendar, alphabet and coffee</h1>
+        <p>Ethiopia is in the Horn of Africa. Its highlands, ancient kingdoms and many peoples make it one of the most culturally rich countries in the world.</p>
+      </section>
+
+      <section class="section">
+        <h2>Quick facts</h2>
+        <div class="cards">
+          <div class="card"><h3>Capital</h3><p>Addis Ababa, also the headquarters of the African Union.</p></div>
+          <div class="card"><h3>Languages</h3><p>Amharic is the federal working language. Oromo, Tigrinya, Somali and many more are also spoken.</p></div>
+          <div class="card"><h3>Own calendar</h3><p>12 months of 30 days plus a short 13th month called Pagume. It is about 7 to 8 years behind the Gregorian calendar.</p></div>
+          <div class="card"><h3>Own alphabet</h3><p>Ge'ez (fidel) is one of the oldest alphabets still in use.</p></div>
+        </div>
+      </section>
+
+      <section class="section gray">
+        <h2>A short history</h2>
+        <ul class="history">
+          <li><strong>3.2 million years ago:</strong> Lucy (Dinknesh), an early human ancestor, lived in Ethiopia.</li>
+          <li><strong>1st to 8th century:</strong> The Aksumite kingdom builds giant stone obelisks and becomes Christian.</li>
+          <li><strong>12th to 13th century:</strong> The churches of Lalibela are carved from rock.</li>
+          <li><strong>1636:</strong> Emperor Fasilides founds Gondar.</li>
+          <li><strong>1896:</strong> Ethiopia wins the Battle of Adwa against Italy and stays independent.</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>Festivals</h2>
+        <p>Press a festival name to open or close it.</p>
+        <div class="accordion">
+          <button class="acc-btn" onclick="togglePanel(this)">Timket (Epiphany) - January 19</button>
+          <div class="panel"><p>Celebrates the baptism of Jesus. Colorful processions carry replicas of the Ark of the Covenant (tabots) to the water, and people wear white. Gondar and Lalibela are great places to see it.</p></div>
+
+          <button class="acc-btn" onclick="togglePanel(this)">Meskel - September 27</button>
+          <div class="panel"><p>Marks the finding of the True Cross. A huge bonfire is lit in Meskel Square in Addis Ababa and in towns across the country.</p></div>
+
+          <button class="acc-btn" onclick="togglePanel(this)">Enkutatash (New Year) - September 11</button>
+          <div class="panel"><p>The Ethiopian New Year comes at the end of the rainy season, when fields are covered with yellow flowers. Families share food and children sing from door to door.</p></div>
+
+          <button class="acc-btn" onclick="togglePanel(this)">Genna (Christmas) - January 7</button>
+          <div class="panel"><p>Celebrated with an all-night church service and white traditional clothes. Lalibela has one of the most moving services.</p></div>
+
+          <button class="acc-btn" onclick="togglePanel(this)">Irreecha - early October</button>
+          <div class="panel"><p>A thanksgiving festival of the Oromo people held beside lakes and rivers, with songs and traditional clothing. It is celebrated at Lake Hora in Bishoftu.</p></div>
+        </div>
+      </section>
+
+      <section class="section gray">
+        <h2>Traditions to experience</h2>
+        <div class="cards">
+          <div class="card"><h3>Coffee ceremony</h3><p>Coffee began in Ethiopia. Beans are roasted, ground and brewed in front of you, then served in three rounds.</p></div>
+          <div class="card"><h3>Injera and shared meals</h3><p>Sour teff flatbread served with stews. Feeding someone by hand (gursha) shows friendship.</p></div>
+          <div class="card"><h3>Music and dance</h3><p>Each region has its own rhythm, from the shoulder dance Eskista to the masenqo and krar instruments.</p></div>
+          <div class="card"><h3>Respectful travel</h3><p>Remove shoes in churches, dress modestly and ask before photographing people.</p></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= DESTINATIONS PAGE ================= -->
+    <div id="page-destinations" class="page" style="display: none;">
+      <section class="city">
+        <p class="label">Destinations</p>
+        <h1>Places to visit</h1>
+        <p>Choose a category, then press Learn more to see the story, travel tips and a map.</p>
+      </section>
+
+      <section class="section">
+        <div class="filters">
+          <button class="filter active" onclick="filterCards('all', this)">All</button>
+          <button class="filter" onclick="filterCards('historic', this)">Historic</button>
+          <button class="filter" onclick="filterCards('nature', this)">Nature</button>
+          <button class="filter" onclick="filterCards('living', this)">Living culture</button>
+        </div>
+
+        <div class="cards">
+          <div class="card" data-type="historic">
+            <div class="photo lalibela"><img src="lalibel.jpg" class="den"></div>
+            <div class="card-text">
+              <h3>Lalibela</h3>
+              <p class="region">Amhara Region</p>
+              <p>Eleven churches carved downward out of solid rock in the 12th-13th centuries.</p>
+              <a class="btn small" href="#lalibela" onclick="showPage('lalibela')">Learn more</a>
+            </div>
+          </div>
+
+          <div class="card" data-type="historic">
+            <div class="photo axum"><img src="castl.jpg" class="den"></div>
+            <div class="card-text">
+              <h3>Axum</h3>
+              <p class="region">Tigray Region</p>
+              <p>Capital of the ancient Aksumite kingdom, famous for giant carved stone obelisks.</p>
+              <a class="btn small" href="#axum" onclick="showPage('axum')">Learn more</a>
+            </div>
+          </div>
+
+          <div class="card" data-type="historic">
+            <div class="photo gondar"><img src="gonder.jpg" class="den"></div>
+            <div class="card-text">
+              <h3>Gondar</h3>
+              <p class="region">Amhara Region</p>
+              <p>The Camelot of Africa, with 17th-century royal castles and painted churches.</p>
+              <a class="btn small" href="#gondar" onclick="showPage('gondar')">Learn more</a>
+            </div>
+          </div>
+
+          <div class="card" data-type="nature">
+            <div class="photo simien"><img src="zing.jpg" class="den"></div>
+            <div class="card-text">
+              <h3>Simien Mountains</h3>
+              <p class="region">Amhara Region</p>
+              <p>Dramatic cliffs and trekking trails, home to gelada baboons and the Walia ibex.</p>
+              <a class="btn small" href="#simien" onclick="showPage('simien')">Learn more</a>
+            </div>
+          </div>
+
+          <div class="card" data-type="nature">
+            <div class="photo tana"><img src="tanana.jpg" class="den"></div>
+            <div class="card-text">
+              <h3>Lake Tana and Bahir Dar</h3>
+              <p class="region">Amhara Region</p>
+              <p>Source of the Blue Nile, with island monasteries and the Blue Nile Falls.</p>
+              <a class="btn small" href="#tana" onclick="showPage('tana')">Learn more</a>
+            </div>
+          </div>
+
+          <div class="card" data-type="living">
+            <div class="photo harar"><img src="harermosq.jpg" class="den"></div>
+            <div class="card-text">
+              <h3>Harar Jugol</h3>
+              <p class="region">Harari Region</p>
+              <p>A walled city with 82 mosques and a famous tradition of feeding wild hyenas.</p>
+              <a class="btn small" href="#harar" onclick="showPage('harar')">Learn more</a>
+            </div>
+          </div>
+
+          <div class="card" data-type="nature">
+            <div class="photo omo"><img src="omo.jpg" class="den"></div>
+            <div class="card-text">
+              <h3>Lower Omo Valley</h3>
+              <p class="region">Southern Ethiopia</p>
+              <p>Home to many communities with their own clothing, body art and markets.</p>
+              <a class="btn small" href="#omo" onclick="showPage('omo')">Learn more</a>
+            </div>
+          </div>
+
+          <div class="card" data-type="nature">
+            <div class="photo danakil"><img src="denakil.jpg" class="den"></div>
+            <div class="card-text">
+              <h3>Danakil Depression</h3>
+              <p class="region">Afar Region</p>
+              <p>One of the hottest places on Earth, with colorful sulfur springs and salt flats.</p>
+              <a class="btn small" href="#danakil" onclick="showPage('danakil')">Learn more</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= DESTINATION DETAIL PAGES ================= -->
+    <div id="page-lalibela" class="page" style="display: none;">
+      <section class="lalybela">
+        <p class="label">Amhara Region</p>
+        <h1>Lalibela</h1>
+        <p>Eleven churches carved downward out of solid rock in the 12th-13th centuries.</p>
+      </section>
+      <section class="section">
+        <p><a class="back" href="#destinations" onclick="showPage('destinations')">&larr; Back to destinations</a></p>
+        <div class="two-columns">
+          <div>
+            <h2>About Lalibela</h2>
+            <p>Lalibela is one of the holiest places in Ethiopian Orthodox Christianity. Its eleven churches were cut out of the rock from the top down and are linked by tunnels.</p>
+            <h3>Highlights</h3>
+            <ul>
+              <li>Bete Giyorgis, the cross-shaped church</li>
+              <li>Genna (Christmas) service on January 7</li>
+              <li>Dawn prayers with pilgrims in white</li>
+            </ul>
+            <h3>Visitor info</h3>
+            <p><strong>Best time:</strong> October to March.</p>
+            <p><strong>Travel tip:</strong> Take off your shoes before entering a church.</p>
+          </div>
+          <div>
+            <h3>Map</h3>
+            <iframe title="Map of Lalibela" width="100%" height="380" loading="lazy" src="https://maps.google.com/maps?q=12.0317,39.0417&z=14&output=embed"></iframe>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div id="page-axum" class="page" style="display: none;">
+      <section class="axsum">
+        <p class="label">Tigray Region</p>
+        <h1>Axum</h1>
+        <p>Capital of the ancient Aksumite kingdom, famous for giant carved stone obelisks.</p>
+      </section>
+      <div class="flag-stripe"></div>
+      <section class="section">
+        <p><a class="back" href="#destinations" onclick="showPage('destinations')">&larr; Back to destinations</a></p>
+        <div class="two-columns">
+          <div>
+            <h2>About Axum</h2>
+            <p>Axum was the center of a powerful trading kingdom between the 1st and 8th centuries. Its rulers built tall stone obelisks and later became Christian.</p>
+            <h3>Highlights</h3>
+            <ul>
+              <li>The Northern Stelae (obelisk) field</li>
+              <li>Church of St. Mary of Zion</li>
+              <li>Hidar Tsion festival in late November</li>
+            </ul>
+            <h3>Visitor info</h3>
+            <p><strong>Best time:</strong> October to March.</p>
+          </div>
+          <div>
+            <h3>Map</h3>
+            <iframe title="Map of Axum" width="100%" height="380" loading="lazy" src="https://maps.google.com/maps?q=14.1211,38.7231&z=14&output=embed"></iframe>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div id="page-gondar" class="page" style="display: none;">
+      <section class="gond">
+        <p class="label">Amhara Region</p>
+        <h1>Gondar</h1>
+        <p>The Camelot of Africa, with 17th-century royal castles and painted churches.</p>
+      </section>
+      <div class="flag-stripe"></div>
+      <section class="section">
+        <p><a class="back" href="#destinations" onclick="showPage('destinations')">&larr; Back to destinations</a></p>
+        <div class="two-columns">
+          <div>
+            <h2>About Gondar</h2>
+            <p>Emperor Fasilides founded Gondar in 1636. The royal enclosure Fasil Ghebbi has castles that mix Ethiopian, Portuguese and Indian styles.</p>
+            <h3>Highlights</h3>
+            <ul>
+              <li>Fasil Ghebbi royal enclosure</li>
+              <li>Debre Berhan Selassie church</li>
+              <li>Timket festival at Fasilides' Bath</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Map</h3>
+            <iframe title="Map of Gondar" width="100%" height="380" loading="lazy" src="https://maps.google.com/maps?q=12.6030,37.4521&z=13&output=embed"></iframe>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div id="page-simien" class="page" style="display: none;">
+      <section class="semen">
+        <p class="label">Amhara Region</p>
+        <h1>Simien Mountains</h1>
+        <p>Dramatic cliffs and trekking trails, home to gelada baboons and the Walia ibex.</p>
+      </section>
+      <div class="flag-stripe"></div>
+      <section class="section">
+        <p><a class="back" href="#destinations" onclick="showPage('destinations')">&larr; Back to destinations</a></p>
+        <div class="two-columns">
+          <div>
+            <h2>About Simien Mountains</h2>
+            <p>The Simien Mountains National Park has sharp peaks and deep valleys. It became a World Heritage Site in 1978. Ras Dashen is one of the highest mountains in Africa.</p>
+            <h3>Highlights</h3>
+            <ul>
+              <li>Gelada baboons near Chennek</li>
+              <li>Imet Gogo and Saha viewpoints</li>
+              <li>Multi-day treks with camping</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Map</h3>
+            <iframe title="Map of Simien Mountains" width="100%" height="380" loading="lazy" src="https://maps.google.com/maps?q=13.2300,38.0000&z=9&output=embed"></iframe>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div id="page-tana" class="page" style="display: none;">
+      <section class="bahir">
+        <p class="label">Amhara Region</p>
+        <h1>Lake Tana and Bahir Dar</h1>
+        <p>Source of the Blue Nile, with island monasteries and the Blue Nile Falls.</p>
+      </section>
+      <div class="flag-stripe"></div>
+      <section class="section">
+        <p><a class="back" href="#destinations" onclick="showPage('destinations')">&larr; Back to destinations</a></p>
+        <div class="two-columns">
+          <div>
+            <h2>About Lake Tana</h2>
+            <p>Lake Tana is the largest lake in Ethiopia and the source of the Blue Nile. Many islands hold monasteries from the 14th century.</p>
+            <h3>Highlights</h3>
+            <ul>
+              <li>Boat trip to island monasteries</li>
+              <li>Blue Nile Falls</li>
+              <li>Bird watching and hippos</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Map</h3>
+            <iframe title="Map of Lake Tana" width="100%" height="380" loading="lazy" src="https://maps.google.com/maps?q=11.5936,37.3908&z=11&output=embed"></iframe>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div id="page-harar" class="page" style="display: none;">
+      <section class="harer">
+        <p class="label">Harari Region</p>
+        <h1>Harar Jugol</h1>
+        <p>A walled city with 82 mosques and a famous tradition of feeding wild hyenas.</p>
+      </section>
+      <div class="flag-stripe"></div>
+      <section class="section">
+        <p><a class="back" href="#destinations" onclick="showPage('destinations')">&larr; Back to destinations</a></p>
+        <div class="two-columns">
+          <div>
+            <h2>About Harar Jugol</h2>
+            <p>Harar Jugol is an old walled city with five gates and hundreds of narrow alleys. At night, hyena men feed wild hyenas by hand.</p>
+            <h3>Highlights</h3>
+            <ul>
+              <li>Walking through the old city alleys</li>
+              <li>Hyena feeding at dusk</li>
+              <li>Harari coffee and spice markets</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Map</h3>
+            <iframe title="Map of Harar Jugol" width="100%" height="380" loading="lazy" src="https://maps.google.com/maps?q=9.3126,42.1180&z=14&output=embed"></iframe>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div id="page-omo" class="page" style="display: none;">
+      <section class="omoe">
+        <p class="label">Southern Ethiopia</p>
+        <h1>Lower Omo Valley</h1>
+        <p>Home to many communities with their own clothing, body art and markets.</p>
+      </section>
+      <div class="flag-stripe"></div>
+      <section class="section">
+        <p><a class="back" href="#destinations" onclick="showPage('destinations')">&larr; Back to destinations</a></p>
+        <div class="two-columns">
+          <div>
+            <h2>About Lower Omo Valley</h2>
+            <p>The Lower Omo Valley is home to many peoples, such as the Hamar, Karo, Mursi and Dassanech. Weekly markets are colorful meeting places.</p>
+            <h3>Highlights</h3>
+            <ul>
+              <li>Turmi Monday market</li>
+              <li>Key Afer Thursday market</li>
+              <li>Omo River scenery</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Map</h3>
+            <iframe title="Map of Lower Omo Valley" width="100%" height="380" loading="lazy" src="https://maps.google.com/maps?q=4.9667,36.4833&z=8&output=embed"></iframe>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div id="page-danakil" class="page" style="display: none;">
+      <section class="dena">
+        <p class="label">Afar Region</p>
+        <h1>Danakil Depression</h1>
+        <p>One of the hottest places on Earth, with colorful sulfur springs and salt flats.</p>
+      </section>
+      <div class="flag-stripe"></div>
+      <section class="section">
+        <p><a class="back" href="#destinations" onclick="showPage('destinations')">&larr; Back to destinations</a></p>
+        <div class="two-columns">
+          <div>
+            <h2>About Danakil Depression</h2>
+            <p>The Danakil Depression lies more than 100 m below sea level. The Dallol area glows yellow, green and orange, and the Erta Ale volcano has a lava lake.</p>
+            <h3>Highlights</h3>
+            <ul>
+              <li>Dallol colorful springs</li>
+              <li>Erta Ale lava lake at night</li>
+              <li>Afar salt caravans</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Map</h3>
+            <iframe title="Map of Danakil Depression" width="100%" height="380" loading="lazy" src="https://maps.google.com/maps?q=14.2417,40.3000&z=9&output=embed"></iframe>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= GALLERY PAGE ================= -->
+    <div id="page-gallery" class="page" style="display: none;">
+      <section class="smal">
+        <p class="label">Gallery</p>
+        <h1>Ethiopia in pictures</h1>
+        <p>Click on an image to view it in fullscreen.</p>
+      </section>
+      <section class="section">
+        <div class="gallery">
+          <div class="figure"><div class="photo lalibela"><img src="lalibel.jpg" class="photo"></div><p>Rock-hewn churches of Lalibela</p></div>
+          <div class="figure"><div class="photo axum"><img src="castl.jpg" class="photo"></div><p>Obelisks of Axum</p></div>
+          <div class="figure"><div class="photo gondar"><img src="gonder.jpg" class="photo"></div><p>Royal castles of Gondar</p></div>
+          <div class="figure"><div class="photo simien"><img src="semen.jpg" class="photo"></div><p>Simien Mountains</p></div>
+          <div class="figure"><div class="photo tana"><img src="tana.jpg" class="photo"></div><p>Island monasteries of Lake Tana</p></div>
+          <div class="figure"><div class="photo harar"><img src="jegol.jpg" class="photo"></div><p>Alleys of Harar</p></div>
+          <div class="figure"><div class="photo omo"><img src="omo.jpg" class="photo"></div><p>Lower Omo Valley</p></div>
+          <div class="figure"><div class="photo danakil"><img src="denakil.jpg" class="photo"></div><p>Danakil Depression</p></div>
+          <div class="figure"><div class="photo coffee"><img src="coffe.jpg" class="photo"></div><p>Coffee ceremony</p></div>
+          <div class="figure"><div class="photo timket"><img src="timket.jpg" class="photo"></div><p>Timket festival</p></div>
+          <div class="figure"><div class="photo injera"><img src="ingera.jpg" class="photo"></div><p>Injera and stews</p></div>
+          <div class="figure"><div class="photo dance"><img src="dance.jpg" class="photo"></div><p>Eskista dance</p></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= CONTACT PAGE ================= -->
+    <div id="page-contact" class="page" style="display: none;">
+      <section class="hero small">
+        <p class="label">Contact</p>
+        <h1>Plan your visit</h1>
+        <p>Send us a message or estimate your trip budget below.</p>
+      </section>
+
+      <!-- 1. TRIP BUDGET ESTIMATOR (Separate Section) -->
+      <section class="section gray">
+        <div class="estimator-box">
+          <h2>Trip budget estimator</h2>
+          <p class="note">Use this tool to get a rough idea of how much your trip might cost. (For demo purposes only)</p>
+          
+          <div class="form-row">
+            <div class="form-group">
+              <label for="days">Number of days</label>
+              <input type="number" id="days" value="7" min="1" max="30">
+            </div>
+            <div class="form-group">
+              <label for="style">Travel style</label>
+              <select id="style">
+                <option value="40">Budget ($40 per day)</option>
+                <option value="90">Comfort ($90 per day)</option>
+                <option value="180">Premium ($180 per day)</option>
+              </select>
+            </div>
+          </div>
+          
+          <button class="btn" onclick="calculateCost()">Estimate cost</button>
+          <p id="result" class="result"></p>
+        </div>
+      </section>
+
+      <!-- 2. CONTACT & FORM (Separate Section) -->
+      <section class="section">
+        <div class="contact-wrapper">
+          <!-- Contact Info -->
+          <div class="contact-info">
+            <h2>Contact details</h2>
+            <p><strong>Castel Tour and Travel</strong></p>
+            <p>Email: <a href="mailto:hanameriam141@gmail.com">hanameriam141@gmail.com</a></p>
+            <p>Phone: <a href="tel:0948141618">0948141618</a></p>
+            <p>Address: Bahir Dar, Ethiopia</p>
+            <p>We are happy to help you plan your journey!</p>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form">
+            <h2>Ask a question</h2>
+            <form onsubmit="return checkForm()">
+              <label for="name">Name</label>
+              <input type="text" id="name">
+              <span class="error" id="nameError"></span>
+
+              <label for="email">Email</label>
+              <input type="text" id="email">
+              <span class="error" id="emailError"></span>
+
+              <label for="message">Message</label>
+              <textarea id="message" rows="5"></textarea>
+              <span class="error" id="messageError"></span>
+
+              <button class="btn" type="submit">Send message</button>
+              <p id="success" class="success"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>2026 Castel Tour and Travel. All rights reserved.</p>
+  </footer>
+
+  <a class="to-top" href="#top" onclick="window.scrollTo(0,0)">Top</a>
+
+  <script src="script.js"></script>
+</body>
+  </html>
