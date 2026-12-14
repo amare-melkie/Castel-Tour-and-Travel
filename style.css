@@ -70,7 +70,7 @@ nav a.active {
 
 /* 3. Hero sections */
 .hero {
-  background-image: linear-gradient(rgba(0,40,25,0.55),rgba(0,40,25,0.55)), url('123.jpg');
+  background-image: linear-gradient(rgba(0,40,25,0.55),rgba(0,40,25,0.55)), url('images/123.jpg');
   background-position: center;
   background-size: cover;
   color: white;
@@ -79,14 +79,14 @@ nav a.active {
 
 .hero.small { 
   padding: 50px 6% 40px; 
-  background-image: linear-gradient(rgba(0,40,25,0.55),rgba(0,40,25,0.55)), url('amazing.jpeg');
+  background-image: linear-gradient(rgba(0,40,25,0.55),rgba(0,40,25,0.55)), url('images/amazing.jpeg');
   background-position: center;
   background-size: cover;
 }
 
 .smal { 
   padding: 50px 6% 40px;
-  background-image: linear-gradient(rgba(0,40,25,0.55),rgba(0,40,25,0.55)), url('agew.jpg');
+  background-image: linear-gradient(rgba(0,40,25,0.55),rgba(0,40,25,0.55)), url('images/agew.jpg');
   background-position: center;
   background-size: cover;
   color: white;
@@ -95,7 +95,7 @@ nav a.active {
 
 .city {
   padding: 50px 6% 40px;
-  background-image: linear-gradient(rgba(0,40,25,0.55),rgba(0,40,25,0.55)), url('city.jpg');
+  background-image: linear-gradient(rgba(0,40,25,0.55),rgba(0,40,25,0.55)), url('images/city.jpg');
   background-position: center;
   background-size: cover;
   color: white;
@@ -104,7 +104,7 @@ nav a.active {
 
 .lalybela {
   padding: 50px 6% 40px;
-  background-image: linear-gradient(rgba(0,40,25,0.55),rgba(0,40,25,0.55)), url('lalybela.jpeg');
+  background-image: linear-gradient(rgba(0,40,25,0.55),rgba(0,40,25,0.55)), url('images/lalybela.jpeg');
   background-position: center;
   background-size: cover;
   color: white;
@@ -113,7 +113,7 @@ nav a.active {
 
 .dena {
   padding: 50px 6% 40px;
-  background-image: linear-gradient(rgba(0,40,25,0.55),rgba(0,40,25,0.55)), url('denakl.jpeg');
+  background-image: linear-gradient(rgba(0,40,25,0.55),rgba(0,40,25,0.55)), url('images/denakl.jpeg');
   background-position: center;
   background-size: cover;
   color: white;
@@ -122,7 +122,7 @@ nav a.active {
 
 .bahir {
   padding: 50px 6% 40px;
-  background-image: linear-gradient(rgba(0,40,25,0.55),rgba(0,40,25,0.55)), url('bahir.jpg');
+  background-image: linear-gradient(rgba(0,40,25,0.55),rgba(0,40,25,0.55)), url('images/bahir.jpg');
   background-position: center;
   background-size: cover;
   color: white;
@@ -131,7 +131,7 @@ nav a.active {
 
 .omoe {
   padding: 50px 6% 40px;
-  background-image: linear-gradient(rgba(0,40,25,0.55),rgba(0,40,25,0.55)), url('omo2.jpg');
+  background-image: linear-gradient(rgba(0,40,25,0.55),rgba(0,40,25,0.55)), url('images/omo2.jpg');
   background-position: center;
   background-size: cover;
   color: white;
@@ -140,7 +140,7 @@ nav a.active {
 
 .axsum {
   padding: 50px 6% 40px;
-  background-image: linear-gradient(rgba(0,40,25,0.55),rgba(0,40,25,0.55)), url('aksum2.jpg');
+  background-image: linear-gradient(rgba(0,40,25,0.55),rgba(0,40,25,0.55)), url('images/aksum2.jpg');
   background-position: center;
   background-size: cover;
   color: white;
@@ -149,7 +149,7 @@ nav a.active {
 
 .semen {
   padding: 50px 6% 40px;
-  background-image: linear-gradient(rgba(0,40,25,0.55),rgba(0,40,25,0.55)), url('mountain.jpg');
+  background-image: linear-gradient(rgba(0,40,25,0.55),rgba(0,40,25,0.55)), url('images/mountain.jpg');
   background-position: center;
   background-size: cover;
   color: white;
@@ -158,7 +158,7 @@ nav a.active {
 
 .harer {
   padding: 50px 6% 40px;
-  background-image: linear-gradient(rgba(0,40,25,0.55),rgba(0,40,25,0.55)), url('harer2.jpg');
+  background-image: linear-gradient(rgba(0,40,25,0.55),rgba(0,40,25,0.55)), url('images/harer2.jpg');
   background-position: center;
   background-size: cover;
   color: white;
@@ -167,7 +167,7 @@ nav a.active {
 
 .gond {
   padding: 50px 6% 40px;
-  background-image: linear-gradient(rgba(0,40,25,0.55),rgba(0,40,25,0.55)), url('gonder.jpg');
+  background-image: linear-gradient(rgba(0,40,25,0.55),rgba(0,40,25,0.55)), url('images/gonder.jpg');
   background-position: center;
   background-size: cover;
   color: white;
@@ -430,4 +430,4 @@ footer {
     flex-direction: column;
     gap: 0;
   }
-    }
+                                                            }
