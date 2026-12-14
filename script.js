@@ -4,19 +4,16 @@
 
 // 1. PAGE NAVIGATION (Single Page Application logic)
 function showPage(pageId) {
-  // Hide all pages
   var pages = document.getElementsByClassName("page");
   for (var i = 0; i < pages.length; i++) {
     pages[i].style.display = "none";
   }
 
-  // Show the selected page
   var target = document.getElementById("page-" + pageId);
   if (target) {
     target.style.display = "block";
   }
 
-  // Update active state on nav links
   var navLinks = document.querySelectorAll("nav a");
   for (var j = 0; j < navLinks.length; j++) {
     navLinks[j].classList.remove("active");
@@ -26,17 +23,14 @@ function showPage(pageId) {
   if (activeLink) {
     activeLink.classList.add("active");
   } else {
-    // If we are on a destination detail page, highlight "Destinations" in nav
     var destLink = document.getElementById("nav-destinations");
     if (destLink) {
       destLink.classList.add("active");
     }
   }
 
-  // Scroll to top
   window.scrollTo(0, 0);
 
-  // Close mobile menu if open
   var menu = document.getElementById("menu");
   if (menu) {
     menu.classList.remove("open");
